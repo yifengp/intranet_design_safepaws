@@ -26,3 +26,8 @@ This project uses Vite and npm.
 
 - If you update dependencies, re-run `npm install`.
 - Use Ctrl+C to stop the dev server.
+
+
+## Team Member
+
+Linda_Zhao Missy_Yang Yvonne_Yifeng_Peng Yuxin_Wei Ziqian_Li
